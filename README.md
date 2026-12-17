@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797548610
+# TDS 2026 Sep GA6 Question 2
+
+Automated chart data extraction agent.
